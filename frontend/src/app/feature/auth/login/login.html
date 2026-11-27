@@ -1,0 +1,33 @@
+<main>
+  <h1>Connection</h1>
+
+  <form [formGroup]="loginForm" (ngSubmit)="login()">
+    <div>
+      <label for="email">Email</label>
+      <input
+        id="email"
+        type="text"
+        formControlName="email"
+        autocomplete="email"
+        required
+      />
+    </div>
+
+    <div>
+      <label for="password">Password</label>
+      <input
+        id="password"
+        type="password"
+        formControlName="password"
+        autocomplete="current-password"
+        required
+      />
+    </div>
+
+    <button type="submit">
+      Login
+    </button>
+  </form>
+
+  <a routerLink="/register">Register</a>
+</main>
