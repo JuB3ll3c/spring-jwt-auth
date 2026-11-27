@@ -10,4 +10,8 @@ export const routes: Routes = [
     path: 'login',
     loadComponent: () => import('./feature/auth/login/login').then((m) => m.Login),
   },
+  {
+    path: 'register',
+    loadComponent: () => import('./feature/auth/registration/registration').then((m) => m.Registration),
+  },
 ];
